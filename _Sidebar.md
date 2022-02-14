@@ -10,7 +10,7 @@
 * Version Control
 * Text Editor
 * Command line
-* Coding standards
+* Coding standards[Coding standards](https://github.com/Laserjonge/Blok-Tech/wiki/Coding-standards)
 * Linters
 * Deployment
 
