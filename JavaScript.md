@@ -1,7 +1,3 @@
-Here are the JavaScript concepts I am going to use in my matching application:
-* Templates so I only have to create one profile page for all the profiles. This method works server-side.
-* DOM manipulation, this can be done client-side and server-side (if it needs information from the database).
-
-I am not going to use API's to measure the success rate of driving instructor but I can take SVG files from the CBR (Centraal Bureau Rijvaardigheidsbewijzen). This method works client-side and server-side, I will use it client-side because the files are already online on another website.
-
-If JavaScript is disabled, the user can do the core of the interaction by using just HTML and CSS.
+JavaScript was created by Brendan Eich from the US, it was created in 1995.
+There are many version numbers mostly abbreviated as ES..., ES stands for ECMAScript. In this course we are going to use ES6, we already have some experience with ES5 so we have to translate some code to a newer version. ES5 to ES6 was the biggest update in the history of JavaScript.
+All of the updates are considered by 50 to 100 volunteers mostly working at a big tech company like; Google, Facebook, Apple and many more.
