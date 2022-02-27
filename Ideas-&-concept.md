@@ -1,1 +1,1 @@
-Ideas & concept
+My first idea for the matching application was to connect people that offer work with clients. To make it more specific I have decided to focus on driving licenses so I am going to connect students with instructors and vice versa.
