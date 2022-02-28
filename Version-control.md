@@ -1,1 +1,1 @@
-Version control
+I am going to use two or more branches to control my versions. One main branch and a second for a newer part from the code.
