@@ -1,1 +1,1 @@
-Templating engine
+The templating engine that I am going to use is Express Handlebars, it's a little bit hard to set up but easily to understand while you are working. The reason why I have chosen for Handlebars is because I want to work with a template engine I understand.
