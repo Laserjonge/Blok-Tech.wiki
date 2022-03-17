@@ -1,15 +1,15 @@
-## Target audience
-Young people who want to get their driver's license. They between 16 and a half and 25 years old, living in the Randstad, a metropolitan region in the Netherlands.
+## Doelgroep
+Mijn doelgroep bestaat uit jonge mensen die hun rijbewijs willen halen. Qua leeftijd zijn ze tussen de 16 en 25 jaar oud, enkele zullen ouder zijn. Het grootste gedeelte van mijn doelgroep bevind zich binnen de Randstad, in provinciaal gebied is het vaak lastiger om het aanbod aan instructeurs breed te houden waardoor deze mensen waarschijnlijk buiten de doelgroep zullen vallen.
 
-## Competitors
+## Concurrerende partijen
 * https://www.cbr.nl/nl/rijschoolzoeker.htm
 * http://www.rijschoolregister.nl/
 * https://trustoo.nl/nederland/rijschool/
 * https://bumble.com/nl/
 
 ## Job stories
-1. When I turned 18, I am going to take some driving lessons because I want to get my driver's license.
-1. When I am going to take driving lessons, I would like to have an instructor that understands me so I feel comfortable while I am driving.
-1. When I am looking for driving schools, I am looking for school with a high success rate so i know I am in good hands.
-1. When I have found an instructor, I want to know her availabilty so we can see if its matching our schedules.
-1. When I am looking for an instructor, I am searching for teachers near my house so I don't loose time on driving to long to other students.
+1. Wanneer ik 18 word, ben ik van plan om rijlessen te nemen omdat ik graag mijn rijbewijs wil halen.
+1. Wanneer ik rijlessen neem wil ik les krijgen van een instructeur die mijn begrijpt zodat ik mij op mijn gemak voel als ik op de weg ben.
+1. Wanneer ik rijscholen zoek, kijk ik naar scholen met een hoog slagingspercentage, dit vind ik belangrijk om te weten of ik in goede handen ben.
+1. Wanneer ik een rijinstructeur gevonden heb, wil ik graag weten wat zijn beschikbaarheid is zodat ik van te voren kan zien of onze roosters op elkaar aansluiten.
+1. Wanner ik een rijinstructeur zoek, zoek ik naar instructeurs die bij mij in de buurt wonen zodat ik geen tijd verlies aan het wegbrengen/ophalen van anderen studenten.
