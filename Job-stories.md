@@ -12,4 +12,4 @@ Mijn doelgroep bestaat uit jonge mensen die hun rijbewijs willen halen. Qua leef
 1. Wanneer ik rijlessen neem wil ik les krijgen van een instructeur die mijn begrijpt zodat ik mij op mijn gemak voel als ik op de weg ben.
 1. Wanneer ik rijscholen zoek, kijk ik naar scholen met een hoog slagingspercentage, dit vind ik belangrijk om te weten of ik in goede handen ben.
 1. Wanneer ik een rijinstructeur gevonden heb, wil ik graag weten wat zijn beschikbaarheid is zodat ik van te voren kan zien of onze roosters op elkaar aansluiten.
-1. Wanner ik een rijinstructeur zoek, zoek ik naar instructeurs die bij mij in de buurt wonen zodat ik geen tijd verlies aan het wegbrengen/ophalen van anderen studenten.
+1. Wanneer ik een rijinstructeur zoek, zoek ik naar instructeurs die bij mij in de buurt wonen zodat ik geen tijd verlies aan het wegbrengen/ophalen van anderen studenten.
