@@ -2,10 +2,10 @@
 Mijn doelgroep bestaat uit jonge mensen die hun rijbewijs willen halen. Qua leeftijd zijn ze tussen de 16 en 25 jaar oud, enkele zullen ouder zijn. Het grootste gedeelte van mijn doelgroep bevind zich binnen de Randstad, in provinciaal gebied is het vaak lastiger om het aanbod aan instructeurs breed te houden waardoor deze mensen waarschijnlijk buiten de doelgroep zullen vallen.
 
 ## Concurrerende partijen
-* https://www.cbr.nl/nl/rijschoolzoeker.htm
-* http://www.rijschoolregister.nl/
-* https://trustoo.nl/nederland/rijschool/
-* https://bumble.com/nl/
+* [Cbr](https://www.cbr.nl/nl/rijschoolzoeker.htm)
+* [Rijschoolregister](http://www.rijschoolregister.nl/)
+* [Trustoo](https://trustoo.nl/nederland/rijschool/)
+* [Bumble](https://bumble.com/nl/)
 
 ## Job stories
 1. Wanneer ik 18 word, ben ik van plan om rijlessen te nemen omdat ik graag mijn rijbewijs wil halen.
