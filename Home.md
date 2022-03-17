@@ -1,1 +1,5 @@
 Welcome to my wiki from Blok-Tech.
+
+Welkom op mijn Github wiki van het individuele gedeelte van Blok-Tech. Tijdens dit project heb ik een concept ontwikkeld waarbij studenten kunnen matchen met een rijinstructeur aangezien zij normaal gesproken iemand toegewezen krijgen of lessen nemen bij iemand waarvan zij niet eens weten hoe deze persoon eruit of hoe deze persoon is ingesteld. Met Axeleration is dat verleden tijd, vind iemand die bij jou past en leer iemand eerst een beetje kennen voordat je een kostbaar rijles pakket afsluit.
+
+In deze wiki heb ik wekelijks mijn proces bij gehouden, je vind hier aanvullende informatie op de [README](https://github.com/Laserjonge/Blok-Tech/blob/efdb66f8928921e54799fe4861f9a848ed0b4fcf/README.md), je komt er achter hoe mijn applicatie is opgebouwd en waarom ik bepaalde beslissingen heb genomen.
