@@ -1,1 +1,1 @@
-Deployment
+Om een dynamische applicatie of website online te zetten is het niet voldoende om deze zomaar op een server te plaatsen, voor statische HTML en CSS websites is dit vaak wel de ideale oplossing. De deployment tool waarvoor ik gekozen heb ik 
