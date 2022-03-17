@@ -5,6 +5,6 @@ Om een dynamische applicatie of website online te zetten is het niet voldoende o
 * [Hostinger](https://www.heroku.com) weinig configuratie.
 * [DigitalOcean](https://www.digitalocean.com/) meer configuratie maar wel tegen een voordeligere prijs.
 
-Uiteindelijk heb ik gekozen voor Heroku omdat dit werd aangeraden vanuit het lesprogramma. Hiervoor had ik nog niet eerder een website gedeployed en naar mijn idee hadden de meeste van mijn medestudenten ook voor Hereku gekozen dus als ik tegen problemen aan zou lopen had ik de verwachting dat ik door meer mensen geholpen zou kunnen worden, dit bleek later ook het geval te zijn.
+Uiteindelijk heb ik gekozen voor Heroku omdat dit werd aangeraden vanuit het lesprogramma. Hiervóór had ik nog niet eerder een website gedeployed en naar mijn idee hadden de meeste van mijn medestudenten ook voor Hereku gekozen dus als ik tegen problemen aan zou lopen had ik de verwachting dat ik door meer mensen geholpen zou kunnen worden, dit bleek later ook het geval te zijn.
 
 Aan de hand van [deze tutorial](https://www.youtube.com/watch?v=r2S89Hm1Uq0&t=281s) en met hulp en aanwijzingen van student assistent Sam Slotemaker is het mij gelukt om mijn applicatie live te krijgen op het volgende adres: [axeleration.herokuapp.com](http://axeleration.herokuapp.com/)
