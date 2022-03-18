@@ -1,0 +1,1 @@
+De HTML word bij mijn webapplicatie gerenderd door middel van routes met daarin verwijzingen naar de handlebar documenten zie de wiki pagina [Templating engine](https://github.com/Laserjonge/Blok-Tech/wiki/Templating-engine) voor meer informatie.
