@@ -1,1 +1,5 @@
-Database structure
+Door een website/applicatie enkel te deployen kan er nog niet direct gebruik gemaakt worden van de database, hiervoor is (in de meeste gevallen) een externe partij nodig. Met een [MongoDB](https://www.mongodb.com/) account kun je 1 gratis database aanmaken, dit en omdat de docenten en student assistenten hier al goede ervaring mee hadden vormen de reden dat ik voor MongoDB gekozen heb.
+
+Met [Mongoose](https://mongoosejs.com/) heb ik een object aangemaakt waarmee ik vervolgens data modellen werkend heb kunnen krijgen. In mijn case heb ik twee modellen aangemaakt, één om de "statisch" gecodeerde profielen uit de database op te kunnen halen, de ander om de informatie afkomstig uit het filter-formulier op te kunnen halen en in de database op te kunnen slaan. Door het volgende stukje code weet de browser bij "/" (de home route) dat alleen de users die aan de filter eisen voldoen, gerenderd moeten worden:
+
+`const filter = await Filter.findOne().sort({_id: -1}).lean();`
