@@ -1,4 +1,4 @@
-Om een dynamische applicatie of website online te zetten is het niet voldoende om deze zomaar op een server te plaatsen, voor statische HTML en CSS websites is dit vaak wel de ideale oplossing. De deployment tools die overwogen heb zijn:
+Om een dynamische applicatie of website online te zetten is het niet voldoende om deze zomaar op een server te plaatsen, voor statische HTML en CSS websites is dit vaak wel de ideale oplossing. De deployment tools die ik overwogen heb zijn:
 
 * [Heroku](https://www.heroku.com) vanwege de goede documentatie.
 * [HostGator](https://www.hostgator.com/) omdat het eenvoudig zou werken in combinatie met een Node.js applicatie. 
