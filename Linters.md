@@ -11,4 +11,4 @@ Dit zijn de linters onderzocht heb:
 
 
 
-De linter die ik geïnstalleerd heb is [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) van Microsoft.
+De linter die ik geïnstalleerd heb is ESLint omdat je hier de rules goed naar wens in kunt stellen
