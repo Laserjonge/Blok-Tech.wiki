@@ -1,6 +1,7 @@
 ## Api
 Een api (application programming interface) is een methode om tussen meerdere/verschillende websites/programma's/applicaties te communiceren. Vaak wordt api toegepast bij het overdragen van content/data of bij het implementeren daarvan. Veel gebruikte toepassingen zijn onder anderen: weerberichten, betaalverkeer, live sportuitslagen, producten op vergelijkingssites, social media berichten en fonts.
 
+### Fonts
 ```js
 // Eerst API poging
 
@@ -14,6 +15,62 @@ Een api (application programming interface) is een methode om tussen meerdere/ve
 // te nemen omdat dit minder code bevat dan een CSS font-face en dit is 
 // ook het document waar het reguliere stylesheet en de scripts gelinkt
 // worden.
+```
+
+### Maps
+Omdat bovenstaande methode bij mij niet gelukt is, ben ik opzoek gegaan naar een ander API. Al snel kwam ik bij de API van Google Maps, hiervoor is het nodig om een betaalaccount aan te maken door je Paypal-rekening of creditcard te koppelen, beide gaven mij een onbekende error. Hierdoor was het voor bij onmogelijk om hieruit een API op te halen. Gelukkig heb ik een goed Google Maps API alternatief gevonden genaamd [Mapbox](https://www.mapbox.com/).
+
+Met behulp van een tutorial op [YouTube](https://youtu.be/OySigNMXOZU) heb ik de API kunnen aanmaken en kunnen implementeren. Het fijne aan Mapbox is dat je deze tool kosteloos kunt gebruiken. Alle informatie wordt door middel van <script> tags op de desbetreffende HTML pagina. Vervolgens levert Mapbox ook stylesheets die ook hier ingeladen worden. Vanuit je persoonlijke account kun je een API key aan maken, deze gebruikt je in de client-side JavaScript, dit is ook het document waar je noteert wat de browser met de API moet doen en hoe het overkoepelende <div> element eruit moet komen te zien.
+
+Zo heb ook hier progressive enhancement toegepast door de kaart standaard op de exacte locatie van de gebruiker in te zoomen, hiervoor is wel toestemming van de gebruiker nodig. Krijgt de applicatie geen toestemming of blokkeert de gebruiker zijn locatie sowieso dan zoomt de kaart automatisch in op het midden van Nederland.
+
+Verder heb ik nog [Mapbox GL JS](https://docs.mapbox.com/mapbox-gl-js/guides/) toegevoegd, een extensie van Mapbox zodat de gebruiker routes kan plannen van A naar B. Ook hiervoor heb ik in de HTML pagina een apart script en een apart stylesheet ingeladen zodat het de juiste informatie met de juist vormgeving weergeeft.
+
+#### Script en stylesheets
+```html
+<script src='https://api.mapbox.com/mapbox-gl-js/v2.3.1/mapbox-gl.js'></script>
+<link href='https://api.mapbox.com/mapbox-gl-js/v2.3.1/mapbox-gl.css' rel='stylesheet' />
+
+<script src="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-directions/v4.1.0/mapbox-gl-directions.js"></script>
+<link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-directions/v4.1.0/mapbox-gl-directions.css" type="text/css">
+
+<div id="map"></div>
+```
+
+#### Functions en API
+```js
+mapboxgl.accessToken =
+  "pk.eyJ1IjoibGFzZXJib3kiLCJhIjoiY2wxY3NnbHE0MGF3YTNkanB1ZzE4ZHB3dCJ9.SCPhw2B83qUYoIwjEa5kzw";
+
+navigator.geolocation.getCurrentPosition(successLocation, errorLocation, {
+  enableHighAccuracy: true,
+});
+
+function successLocation(position) {
+  setupMap([position.coords.longitude, position.coords.latitude]);
+}
+
+function errorLocation() {
+  setupMap([5.2793703, 52.2129919]);
+}
+
+function setupMap(center) {
+  const map = new mapboxgl.Map({
+    container: "map",
+    style: "mapbox://styles/mapbox/streets-v11",
+    center: center,
+    zoom: 14,
+  });
+
+  const nav = new mapboxgl.NavigationControl();
+  map.addControl(nav);
+
+  var directions = new MapboxDirections({
+	  accessToken: mapboxgl.accessToken
+  })
+
+  map.addControl(directions, "top-left")
+}
 ```
 
 ## Progressive enhancement
