@@ -12,7 +12,8 @@ Een api (application programming interface) is een methode om tussen meerdere/ve
 // om een HTML- of CSS link (naar keuze) op te halen. Persoonlijk heb 
 // ik de keuze gemaakt om dit in de head van mijn main HTML template op
 // te nemen omdat dit minder code bevat dan een CSS font-face en dit is 
-// ook het document waar het reguliere stylesheet en de scripts gelinkt worden.
+// ook het document waar het reguliere stylesheet en de scripts gelinkt
+// worden.
 ```
 
 ## Progressive enhancement
